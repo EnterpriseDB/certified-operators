@@ -33,8 +33,8 @@ metadata:
       ]
     capabilities: Full Lifecycle
     categories: Database
-    containerImage: ghcr.io/cloudnative-pg/plugin-barman-cloud@sha256:6404a416718bd7aad943c67a25a7bb20d0558b43edfeab0bf167f013ca435882
-    createdAt: "2026-11-27T16:02:12Z"
+    containerImage: ghcr.io/cloudnative-pg/plugin-barman-cloud-testing@sha256:ede42b08e7f67444b2afb334953c0a5c3d3d2fd57383bea45953e92d71c0bcd8
+    createdAt: "2026-11-30T16:05:17Z"
     description: Backup and recovery plugin for CloudNativePG, enabling online continuous physical backups of PostgreSQL clusters to object storage.
     operators.operatorframework.io/builder: operator-sdk-v1.42.3
     operators.operatorframework.io/project_layout: go.kubebuilder.io/v4
@@ -289,10 +289,10 @@ spec:
                 - --log-level=debug
                 env:
                 - name: RELATED_IMAGE_SIDECAR
-                  value: ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar@sha256:c669259e20ed1e11fad821f735c396c19d929985aa05b9544b13ecc8b5a386d0
+                  value: ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar-testing@sha256:ea035c7bdf618248a3f906eb7435447ec73148ebebf93cf5cc9cf45f45e67af4
                 - name: SIDECAR_IMAGE
-                  value: ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar@sha256:c669259e20ed1e11fad821f735c396c19d929985aa05b9544b13ecc8b5a386d0
-                image: ghcr.io/cloudnative-pg/plugin-barman-cloud@sha256:6404a416718bd7aad943c67a25a7bb20d0558b43edfeab0bf167f013ca435882
+                  value: ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar-testing@sha256:ea035c7bdf618248a3f906eb7435447ec73148ebebf93cf5cc9cf45f45e67af4
+                image: ghcr.io/cloudnative-pg/plugin-barman-cloud-testing@sha256:ede42b08e7f67444b2afb334953c0a5c3d3d2fd57383bea45953e92d71c0bcd8
                 name: barman-cloud
                 ports:
                 - containerPort: 9090
@@ -420,10 +420,10 @@ spec:
     name: EDB Postgres AI
     url: https://cloudnative-pg.io
   relatedImages:
-  - image: ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar@sha256:c669259e20ed1e11fad821f735c396c19d929985aa05b9544b13ecc8b5a386d0
+  - image: ghcr.io/cloudnative-pg/plugin-barman-cloud-sidecar-testing@sha256:ea035c7bdf618248a3f906eb7435447ec73148ebebf93cf5cc9cf45f45e67af4
     name: sidecar
-  - image: ghcr.io/cloudnative-pg/plugin-barman-cloud@sha256:6404a416718bd7aad943c67a25a7bb20d0558b43edfeab0bf167f013ca435882
+  - image: ghcr.io/cloudnative-pg/plugin-barman-cloud-testing@sha256:ede42b08e7f67444b2afb334953c0a5c3d3d2fd57383bea45953e92d71c0bcd8
     name: barman-cloud
-  - image: ghcr.io/cloudnative-pg/plugin-barman-cloud@sha256:6404a416718bd7aad943c67a25a7bb20d0558b43edfeab0bf167f013ca435882
-    name: plugin-barman-cloud-6404a416718bd7aad943c67a25a7bb20d0558b43edfeab0bf167f013ca435882-annotation
+  - image: ghcr.io/cloudnative-pg/plugin-barman-cloud-testing@sha256:ede42b08e7f67444b2afb334953c0a5c3d3d2fd57383bea45953e92d71c0bcd8
+    name: plugin-barman-cloud-ede42b08e7f67444b2afb334953c0a5c3d3d2fd57383bea45953e92d71c0bcd8-annotation
   version: 0.16.0
