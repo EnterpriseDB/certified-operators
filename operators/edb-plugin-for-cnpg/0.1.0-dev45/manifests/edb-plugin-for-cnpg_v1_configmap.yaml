@@ -1,0 +1,6 @@
+apiVersion: v1
+data:
+  SIDECAR_IMAGE: ghcr.io/enterprisedb/edb-plugin-for-cnpg-testing@sha256:1fc798d39d529db7e5392265f3d73568dad3451a91401683c9bec086909aec15
+kind: ConfigMap
+metadata:
+  name: edb-plugin-for-cnpg
