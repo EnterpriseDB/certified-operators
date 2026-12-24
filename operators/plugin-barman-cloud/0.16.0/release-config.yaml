@@ -1,0 +1,6 @@
+---
+catalog_templates:
+  - template_name: catalog.yaml
+    channels:
+      - stable-v0
+    skipRange: '>=0.15.0-0 <0.16.0'
